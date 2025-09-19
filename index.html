@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INICIO DE SESIÓN</title>
+    <style>
+      /* Estilos generales */
+      body {
+        font-family: Arial, sans-serif;
+        background-image: linear-gradient(to right, #6a11cb, #2575fc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      /* Estilos del formulario */
+      .login-container {
+        background-color: white;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+
+      h1 {
+        color: #6a11cb;
+        margin-bottom: 30px;
+      }
+
+      form {
+        display: grid;
+        grid-gap: 20px;
+      }
+
+      label {
+        font-weight: bold;
+        color: #2575fc;
+      }
+
+      input {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 16px;
+      }
+
+      button {
+        background-color: #6a11cb;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #2575fc;
+      }
+    </style>
+    <script>
+      function validateForm(event) {
+        const inputs = document.querySelectorAll('input');
+        let valid = true;
+
+        inputs.forEach(input => {
+          if (input.value.trim() === '') {
+            valid = false;
+            input.style.borderColor = 'red'; // Resaltar campo vacío
+          } else {
+            input.style.borderColor = '#ccc'; // Restaurar color por defecto
+          }
+        });
+
+        if (!valid) {
+          event.preventDefault(); // Evitar el envío del formulario
+          alert('Por favor, completa todos los campos.');
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="login-container">
+      <h1>BIENVENIDO AL SISTEMA</h1>
+
+      <form action="src/inicio.html" onsubmit="validateForm(event)">
+        <label for="name">NOMBRE:</label>
+        <input type="text" id="name" placeholder="gudiel" />
+        <label for="lastname">APELLIDO:</label>
+        <input type="text" id="lastname" placeholder="chaves" />
+        <label for="password">CONTRASEÑA:</label>
+        <input type="password" id="password" placeholder="12345" />
+        <label for="email">CORREO:</label>
+        <input type="email" id="email" placeholder="ejemplo@gmail.com" />
+        <button type="submit">ENVIAR</button>
+      </form>
+    </div>
+  </body>
+</html>

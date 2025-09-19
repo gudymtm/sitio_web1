@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contactos</title>
+    <style>
+      /* Estilos generales */
+      body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f0f4f8;
+        color: #333;
+      }
+
+      header {
+        background-color: #6a11cb;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 2.5em;
+      }
+
+      p {
+        font-size: 1.2em;
+        margin: 5px 0 20px;
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      section {
+        margin: 20px 0;
+      }
+
+      .contact-info {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+      }
+
+      .info-card {
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        margin: 10px;
+        padding: 15px;
+        width: 250px;
+        text-align: center;
+      }
+
+      .info-card h3 {
+        color: #6a11cb;
+        margin: 10px 0;
+      }
+
+      form {
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        max-width: 600px;
+        margin: auto;
+      }
+
+      label {
+        display: block;
+        margin: 10px 0 5px;
+        font-weight: bold;
+        color: #2575fc;
+      }
+
+      input, textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 16px;
+        margin-bottom: 15px;
+      }
+
+      button {
+        background-color: #6a11cb;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      button:hover {
+        background-color: #2575fc;
+      }
+
+      footer {
+        text-align: center;
+        padding: 15px 0;
+        background-color: #6a11cb;
+        color: white;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Contacto</h1>
+      <p>Estamos aquí para ayudarte</p>
+    </header>
+
+    <main>
+      <section class="contact-info">
+        <div class="info-card">
+          <h3>Teléfono</h3>
+          <p>+123 456 7890</p>
+        </div>
+        <div class="info-card">
+          <h3>Correo Electrónico</h3>
+          <p>contacto@ejemplo.com</p>
+        </div>
+        <div class="info-card">
+          <h3>Dirección</h3>
+          <p>Calle Ejemplo 123, Ciudad, País</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Envíanos un Mensaje</h2>
+        <form action="#" method="post">
+          <label for="name">Nombre:</label>
+          <input type="text" id="name" name="name" required placeholder="Tu nombre" />
+
+          <label for="email">Correo Electrónico:</label>
+          <input type="email" id="email" name="email" required placeholder="tuemail@ejemplo.com" />
+
+          <label for="message">Mensaje:</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
+
+          <button type="submit">Enviar Mensaje</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Pie de la página &copy; 2025 - Mi sitio web</p>
+    </footer>
+  </body>
+</html>

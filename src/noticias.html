@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOP SKINS</title>
+    <style>
+      /* Estilos generales */
+      body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f0f4f8;
+        color: #333;
+      }
+
+      header {
+        background-color: #6a11cb;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 2.5em;
+      }
+
+      p {
+        font-size: 1.2em;
+        margin: 5px 0 20px;
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      section {
+        margin: 20px 0;
+      }
+
+      section p {
+        font-size: 1.5em;
+        font-weight: bold;
+        color: #2575fc;
+      }
+
+      div {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+      }
+
+      article {
+        position: relative;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        margin: 10px;
+        padding: 15px;
+        text-align: center;
+        transition: transform 0.3s;
+        width: 250px;
+        overflow: hidden;
+      }
+
+      article:hover {
+        transform: translateY(-5px);
+      }
+
+      h3 {
+        font-size: 1.3em;
+        margin: 10px 0;
+        color: #6a11cb;
+      }
+
+      img {
+        max-width: 100%;
+        border-radius: 5px;
+        transition: transform 0.3s;
+      }
+
+      article:hover img {
+        transform: scale(1.1);
+      }
+
+      .info {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background-color: rgba(0, 0, 0, 0.7);
+        color: white;
+        padding: 10px;
+        opacity: 0;
+        transition: opacity 0.3s;
+        text-align: left;
+      }
+
+      article:hover .info {
+        opacity: 1;
+      }
+
+      footer {
+        text-align: center;
+        padding: 15px 0;
+        background-color: #6a11cb;
+        color: white;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>TOP SKINS</h1>
+      <p>Estas son las mejores skins del juego</p>
+    </header>
+
+    <main>
+      <section>
+        <p>BATTLEROYALE</p>
+        <div>
+          <article>
+            <h3>SKIN 1</h3>
+            <img src="../img/skin1.jpg" alt="SKIN 1" />
+            <div class="info">
+              <p><strong>Descripción:</strong> Esta skin es conocida por su diseño único y colores vibrantes.</p>
+              <p><strong>Raridad:</strong> Épica</p>
+              <p><strong>Precio:</strong> 1200 V-Bucks</p>
+            </div>
+          </article>
+
+          <article>
+            <h3>SKIN 2</h3>
+            <img src="../img/skin2.jpg" alt="SKIN 2" />
+            <div class="info">
+              <p><strong>Descripción:</strong> Una skin que destaca en el campo de batalla con su armadura brillante.</p>
+              <p><strong>Raridad:</strong> Legendaria</p>
+              <p><strong>Precio:</strong> 1500 V-Bucks</p>
+            </div>
+          </article>
+
+          <article>
+            <h3>SKIN 3</h3>
+            <img src="../img/skin3.jpg" alt="SKIN 3" />
+            <div class="info">
+              <p><strong>Descripción:</strong> Inspirada en un guerrero antiguo, esta skin es perfecta para los amantes de la historia.</p>
+              <p><strong>Raridad:</strong> Rara</p>
+              <p><strong>Precio:</strong> 800 V-Bucks</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    
+    <footer>
+      <p>Pie de la página &copy; 2025 - Mi sitio web</p>
+    </footer>
+  </body>
+</html>
